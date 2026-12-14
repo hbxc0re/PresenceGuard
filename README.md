@@ -1,5 +1,8 @@
 # PresenceGuard
 
+<img width="933" height="930" alt="Screen Shot 2026-12-13 at 11 45 44 PM" src="https://github.com/user-attachments/assets/2d55fd63-1f05-4768-8327-91d30bdf64c5" />
+
+
 A lightweight native macOS menu-bar and windowed presence app built with SwiftUI, `AVFoundation`, Apple `Vision`, `CryptoKit`, and `LocalAuthentication`.
 
 ## Features
